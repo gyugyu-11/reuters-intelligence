@@ -77,7 +77,84 @@
           "source": "Reuters"
         }
       ]
+    },
+    "wednesday": {
+      "updated_at": "2026-12-02T15:33:12.072691+09:00",
+      "articles": [
+        {
+          "title": "Morning Bid: In memory of the Oracle",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ka3NHVUs2LXFubC1LWl90bTk1NFc3clp3YVJPNGxMX0EzQmRtdU0yUXU2VFpLUWxlY09UazZkaVR2WVVYdFQyLTVkSnhZdGRodkxaWFBFMUc5NFc3aG1QV2VWUUhscVJyMUlwQ2hvbnFQQWVSYkRPWEcxOHByVUk?oc=5",
+          "published": "Wed, 02 Dec 2026 05:34:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
+          "published": "Wed, 02 Dec 2026 04:19:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnhsY2JFaFRHcTFGeEVVOEpROHRGcGtUQV9nRFVsSTFHN3J3bWpKUXliY1lTRXpxNVRJSjJVWWRLV1dxWDF6NzVidEFvbEVySFV2M2RtZDkxXzg5NWVLUHBObHVYdDg2X0JWXzBHalA3RHVfdGVFMFVGMEdfZ1RQSmVMbmR5M2ZXbGdDcS15OHJUVW5xSDNvSXhvTF9QVERINXlPQ25SOEtCQTdfSDdFeE93?oc=5",
+          "published": "Wed, 02 Dec 2026 05:03:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Asian stocks bounce while dollar climbs on hawkish Fed bets",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
+          "published": "Wed, 02 Dec 2026 02:53:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Gold subdued as investors await US jobs data",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
+          "published": "Wed, 02 Dec 2026 03:14:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5",
+          "published": "Wed, 02 Dec 2026 02:21:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Fires damage two mosques in Texas, sparking calls for investigation",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekJ2MVZnUU5FLWt5ZzNqUk9Oa2dZT0I4MWNSbjNaUDExT1p5UVduQmRBUlhreHE5aDR0ZkhnQU93Vm05RU5mLWpBUDZ3RjEwSmc4TzQ5b2N5RHJRcDl4MkRoVXVzcGJxWmtLUDRBNkRKRFQwaVNZREpuLWNtc0lXeWo3OHcxRWFpT09KNkxuSkRRSU44ODRpVHZWZzVzemZKMmlLeXpSVQ?oc=5",
+          "published": "Wed, 02 Dec 2026 02:01:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Thai court upholds acquittal of ex-PM Thaksin Shinawatra in royal insult case",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzBJRVgxWloyWmFTR0t4LThEbl9lVGd0Sm1rZ0xxeVpsUXd0V3FlT2VtWXQ3VUs5X0lCc0UwOVpYNjhVeHpiTE83TTZzY2NpdTFzSkt1WTJIRmVRVXJJMUUxZjNrRHU3QWczOWlIMi1sQlZBb0dvUFJibndvRUxNUjI0VHB6ZWhtUUNIQ3ViX1BTTFRUWHJ0ajZaV24zVTlPc0JuSFpicUU?oc=5",
+          "published": "Wed, 02 Dec 2026 02:32:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWFSMmNwc3BBV0ZKTDRKaVdOcm5LNExqZEdtWm9vUUExX1Vfd1dKSGRLLUpOUVlrb2FGQmpzblpmU2ZkM0ViaDlvUFVJYXhoZlRpMlhMV0xTVjBqcVhfYi1QZ085NW5WNzdQdDhBUUpxUVZOVEhhRTRzNERFSlQ2RkpQakZOUEc4VmtxYWNpUmhSSGp0QXZpSG5fbGg5MGlsOHUxclZZSEEyMHBBRVdWZ3NpQlhpcy1NNG95cmRxeTdoTHIzT2lkaG9yRkpqVWc?oc=5",
+          "published": "Wed, 02 Dec 2026 02:15:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "John Wayne's name stripped from California airport over racist remarks",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVZXTGVydUxlVnBoVkNJWTh6eTkxTEJoMWZoSkFYdEoyYWtDUHZrUDNGUGVaNFM4cHNfc1R0YUY5NFhNYUhmMWc1VENaNU9SY2x0QnIwejNaYnZHTjFRVUs3TGJVRGpTajEyX2lRMUt6a1VxTXVQX3l2aUNBY0U2em0wLWo0bzlkNUlEd3V0OXJaNjJxaV90c284NzFxX2JVcjFfclJPVllPb25GTDVZ?oc=5",
+          "published": "Wed, 02 Dec 2026 00:32:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "'Even oracles are mortal': investors celebrate Buffett's legacy",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXpiSGpKbmlkSG40R243TGRWZEsyRlM3SWtjWWRWRXFua2oxMThxYlI4aDFCWWVSRnRwdWpaTXFPMGRYSDR6bWlJVHFXU1dMdlFFTHY5LWVEa2dqOEN6X2ROdDdJdWM1dTJnVnlXMFkyWm1IVF9XdjN5X2x6M0Z3cFgxWjE1Y2xZOS1kdVVyRC0xSXA4ZktLSjlrNlZ6ZkRLZTdXZmNQTlBDZXB4cjR2ek91S19GRVlyNHc?oc=5",
+          "published": "Wed, 02 Dec 2026 00:06:00 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "'Rule No. 1: Never lose money': 15 Warren Buffett aphorisms on business, investing and life",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR0liMmhFVFl3ZGotblM0akxfTnM4T3dDNWZiQ2FHZjdDV1Z3azVQZjV5ckxHRWdHc1EtQVZ5TE5RNVVfLS1NQlRMalY1M2xFRklJbUlXdlVHcmVGaWYzaXRxalVVbjBqV0xhanNHZHZ5MERzc0lud29BQ2xfNmZKbERSN3EyLWpFWXJjbEhQUUE2UFFqcFdvSjZEamJJbzRVb0dzMVg1UWh4UnFiNmRaSkNhZGtadTdoYTBBSjlwak5tc094RnVOZF9qcDdMVEU?oc=5",
+          "published": "Wed, 02 Dec 2026 00:23:00 GMT",
+          "source": "Reuters"
+        }
+      ]
     }
   },
-  "last_updated": "2026-12-01T06:58:25.605496+09:00"
+  "last_updated": "2026-12-02T15:33:12.072691+09:00"
 }
