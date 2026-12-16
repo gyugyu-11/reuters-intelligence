@@ -77,7 +77,84 @@
           "source": "Reuters"
         }
       ]
+    },
+    "wednesday": {
+      "updated_at": "2026-12-16T13:07:00.313192+09:00",
+      "articles": [
+        {
+          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+          "published": "Wed, 16 Dec 2026 03:13:34 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Australia's Universal Store reports cyber breach involving customer, employee data",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUhFMkh2NXFUVHFNY19pazJUMHFGZjFRQUNaUTYyelBmU2FDeDJUbkxCRUtJSjZYNWxUUXJoMnBZWVpqOXRNZEZaQXVJUnVLZmFjT2lRT1czbU1hZ2FvTUdDdVkxZWsza0ZGRG5xN3h0bTk5bkN3VjdiWG96VUNzNlhzd2JieEJ5SWg1b203LTc2a0JqVHRkQjBsN25qWERCTUVzMzZ5ZXN3ZUlUWlNpWGd2Y0h2aExKMjZmb0ZkcDZDVzljcFk5bFpQT1Zldw?oc=5",
+          "published": "Wed, 16 Dec 2026 00:55:44 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Trump says he spoke to China's Xi about Nvidia's Huang",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5",
+          "published": "Tue, 15 Dec 2026 23:47:07 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+          "published": "Wed, 16 Dec 2026 00:33:13 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Grand jury rejects Trump DOJ move to charge Comey over alleged leak, source says",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFpNVWh3UzRiZG5IcnJUX29jZDlqWnRTemowdXZ1cHNOTTRwbHR6RXpUUG1yaFZ0LVEwNHQzTURCRURvVzVBMllHWTFlRXFtMi1BVTdzbTI5N0NLcHNOY0VEMTR3NGU0SkhmV18wWFhVQ1NGNzlUOGhJcHQyY0Y3STUtUEpGa2YzcHBuTzRwWnZEXzFBM2lUaTEzZ1diOU10OUMwSGVoeHRyWmdHcjJfeWVUazhVUQ?oc=5",
+          "published": "Tue, 15 Dec 2026 23:57:14 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+          "published": "Wed, 16 Dec 2026 00:17:31 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "G20 leaders chart different course from Trump on key issues",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhsNFNYdE1VVG8tdTZJTFBjM09DNXJXd1RLNWZlMW15LXlDMVQwTnRsS19WMm1Rdl9TT0JvSGpncGYtQlNCVWhKX3p2UDFGblpBdU5fVUJOUTJQaTdneEhPci1IdTZnR09IVjNxaFhRaEV4ZUJseXVzNVBsRkNSX3hSX3NuQk5pNlZIUGFEYmZtUDJiWEdZTU5Ha0p0aWtV?oc=5",
+          "published": "Tue, 15 Dec 2026 23:17:25 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Greer says Brazil-Canada-Mexico pact will not sway US",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOXzZMY3h3Mlp6bUJpaTgtNlEzdHN4OVJoWXpxeTZzT1pLSWNiNm9GVDBsLXZFQjA2c3h4aTVpOHRpQ0dZNDFnTkhPeE1CQVZyRVFzVGtSeUpNN2pMaHRPTEpKMVhDdk1IUWkyVk9zTmk3V2pMRDBZVTQtMWE3cVpEM3BfdExoOFVKZnFyWjc1Tm40WW5HWWlWUzBCUQ?oc=5",
+          "published": "Tue, 15 Dec 2026 22:34:32 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Three Salvadoran soldiers killed in Haiti gang raid",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTNiRFRqUDBtR2VmRFI0REhmSVJfX2FBRTVtbGFSLUpULWcxVGc1N0xYSDREYTlmajFkNURxYXpFS0otSUl6TzA5RXY5VUZ5TUI2MFMydzEydDBQcEozMXVDc0MydXRFa3A0QjIwMVotQzRKWmZWdzhWRGRuMldRYW1KRmJQWWtRMWpsSnpsbVRKVXF6YjQ4b0Qyb1lwSzc3?oc=5",
+          "published": "Tue, 15 Dec 2026 22:51:57 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Rubio defends Russia engagement after photos show chat with Lavrov",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVhMeGpsWXdCdkNUSFdzZnBITkRfeVFUbWpUeF9lb0tLQ2huMmVGOUZtQ2xGRWRiZ2FleUNhTTNpNVBIWlJsdTFkV3BqeEY0TlVJZmltOEhrZHV0Qld4d3NXSmlMaUMwaV9FcTN1UzZwN1FHelFfb3VvdWR3bG5UR3lfNjlDd0JRck1lQ05vUkVqZjdwMURXcVIyNHBDWTlhOXljNkw3eTVZNlVu?oc=5",
+          "published": "Tue, 15 Dec 2026 21:50:19 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
+          "published": "Tue, 15 Dec 2026 22:20:53 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
+          "published": "Wed, 16 Dec 2026 03:29:19 GMT",
+          "source": "Reuters"
+        }
+      ]
     }
   },
-  "last_updated": "2026-12-15T15:09:02.052009+09:00"
+  "last_updated": "2026-12-16T13:07:00.313192+09:00"
 }
