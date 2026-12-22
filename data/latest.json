@@ -77,7 +77,84 @@
           "source": "Reuters"
         }
       ]
+    },
+    "wednesday": {
+      "updated_at": "2026-12-23T01:29:23.878650+09:00",
+      "articles": [
+        {
+          "title": "US consumer confidence falls in December amid stock market selloff",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
+          "published": "Tue, 22 Dec 2026 15:44:33 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "White House AI task force says US already has laws to protect Americans",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+          "published": "Tue, 22 Dec 2026 14:13:43 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+          "published": "Tue, 22 Dec 2026 14:53:03 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Troubled UN faces uncertain future after succession crisis",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDlsR2JHd3V3WHU5aFVNVHltSnV3bDVQcUVPamg3cXhnbjNERGlyVlFTTERaRERyUEZNSzVDWVgxWGxiOXQ3dWpVX01uQVpsdHpEZ0xHQU9SS3hYOENEOFE1U2tPNFFXUFhkN25ySUNxYXl3LWR0TFlKcXlvQzFKaE9FYVRlbzZpWTc3WWs4eXloR1lMOTlYUDZCRHBzcHdjSVVhMlBLNnNXdw?oc=5",
+          "published": "Tue, 22 Dec 2026 13:32:36 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "China's foreign minister urges EU to view Beijing as partner, not rival",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVJuZ1dnejJlT1NvU2RMZ25COFFPcmpTcGJrRWR3cE9WbS1fcjRxd2FOTmdacGVlaEJBb3QzajFXQWxEbUxoOVlta0tialF5aWN6NVBUU2lnaTJuSzh1VlBVdXpGYXM2QWhXZ2hHUV9wT2R2Qm8zRUl1QWduNm56TzhLLWxBbkpHQVNPS1U2Skd2T0hyQy1uck1lZFhlZzByamhLbmtmUVpZUnZKQlYydQ?oc=5",
+          "published": "Tue, 22 Dec 2026 14:11:37 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "PODCAST: US chip bill angers allies",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5",
+          "published": "Tue, 22 Dec 2026 13:28:21 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "As measles roars back in richer nations, Romania points to a grim future",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5",
+          "published": "Tue, 22 Dec 2026 11:35:55 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Israeli-occupied south Lebanon on edge as UN force exits after decades",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRSR0YyOEVDN2hZUDFRWWM0bmxsa1BORWNoVEIzRzNIZUthOEhJT1ZOaWJ3TnFKTWRFdDVxbzVXbWVkN1pwRWdSeWVyWU9lM0RXSVBmRG5VV2hVaUN0dGhpRGJkeTBndzJraEthMkNYZ2hsendOZHpWNzlIbnI4amtNeWkwbXdnb0NNMC1aa19IMXhXX2JSbU05SG0ydGtWU2h5Zm9vSGhNdUZON285dWFQYUxDNzlRWGc?oc=5",
+          "published": "Tue, 22 Dec 2026 14:06:49 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Gilead shares rise as FDA approves new CAR-T therapy for blood cancer",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hHUTRKOGdvb25HelhhOTluTmlkUkxSVWk0UkE5X1U0QU1GQ1VHblJOSUh6dnN0YXZvQ3lHckVIRDhlWEs4LXdzc25maGRSeHBQV2lGN3hYR2h5dEU5UnRmN1AxZkYzclJBM20xM3hDblRlZkJnMjliYVQxSTBQQVNkSzU4eVZwYTE2UVVmbENpSDBucVJ5T2FaR0E1aTlCODludQ?oc=5",
+          "published": "Tue, 22 Dec 2026 14:00:36 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+          "published": "Tue, 22 Dec 2026 14:03:33 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "EU ready to act in response to US Match Act, Commission says",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkF2dnROTzdieEtESTBTX0dGRUZFS0x6ejlpV3drMlZaQUxudUpBZ010T2U0SG10QnZKR01xWjNsMk0ycjh6SGpNNVNTZDEtdzNiY0dYaXdpZmhOZHFjZnBjMmFMbURCLTR3UVplZ0hyZHJrdVZzVWRDdFV2UE9zYXZqSVNfdFJyOVlSa2pOZ3Fma20xdlJCNVk0SEJnaUE?oc=5",
+          "published": "Tue, 22 Dec 2026 11:44:09 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Turkish prosecutor seeks 377 years for jailed Istanbul mayor",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWNjWC1MMHhhYmRfRTVBdC1naFY3aS1mYUxMSnNidVlEdGYwM1FwOTlWa1NNMGpDbnc5azQxZXo0Yk82NUZXY1Joc0dvUFNEblIzT3JBd3JpWkktakp3SXdyQzdfajUtdHRydUpGUGQxVDlLeUhOejMzVlJscExlWlF1MG8wM0dfTVhUVkFCU203enFoc3RRV20yNmtxUTg?oc=5",
+          "published": "Tue, 22 Dec 2026 12:57:55 GMT",
+          "source": "Reuters"
+        }
+      ]
     }
   },
-  "last_updated": "2026-12-22T03:37:55.512440+09:00"
+  "last_updated": "2026-12-23T01:29:23.878650+09:00"
 }
